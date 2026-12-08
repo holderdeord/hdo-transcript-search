@@ -46,9 +46,11 @@ Convert a single XML transcript to indexable JSON:
 Start the webapp in dev mode:
 
     $ cd webapp
-    $ npm install
+    $ npm ci
     $ npm run dev
     # open your browser at http://localhost:7575/
+
+Use `npm ci`, not `npm install`, so the patched versions in `package-lock.json` are kept.
 
 ### Caveats
 
